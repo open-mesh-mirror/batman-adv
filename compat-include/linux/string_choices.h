@@ -6,8 +6,6 @@
 #include <linux/version.h>
 #if LINUX_VERSION_IS_GEQ(6, 5, 0)
 #include_next <linux/string_choices.h>
-#elif LINUX_VERSION_IS_GEQ(5, 18, 0)
-#include <linux/string_helpers.h>
 #endif
 
 #endif /* _NET_BATMAN_ADV_COMPAT_LINUX_STRING_CHOICES_H_ */
